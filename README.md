@@ -31,7 +31,8 @@ iPhone (iOS) is not part of this pilot.
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 1.0.1 (pilot, latest) | `HANDA-pilot.apk` | `8a7e2e922b51941083cfc35cd14b3acaa0b47442846dabaf1b32d71381084538` |
+| 1.0.2 (pilot, latest) | `HANDA-pilot.apk` | `f9d76aaecd6daff36d5e8b0952b62f378e3577f69acc668add968097b91a3235` |
+| 1.0.1 (pilot) | `HANDA-pilot.apk` | `8a7e2e922b51941083cfc35cd14b3acaa0b47442846dabaf1b32d71381084538` |
 | 1.0.0 (pilot) | `HANDA-pilot.apk` | `a153934202fefe73ff52a200bcccfe3bfc7a58c64e3b067084b76ec610f20d16` |
 
 App ID: `com.handa.preparedness`
